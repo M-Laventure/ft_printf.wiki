@@ -13,7 +13,7 @@ Une fois les caracteres stockes :
 * **Affichage et return**
 Une fois qu'on a fait tous ces traitements sur notre chaine de caractere, on affiche la chaine et on renvoie le nombre de caracteres.
 
-**Questions & Remarques : **
+**Questions & Remarques :**
 - Pas besoin de traiter les autres conversions de reels differentes de "f"
 - On n'est pas forces de malloc, on peut faire tous les traitements et afficher directement 
 - le '*' wildcards est un bonus, ca peut etre cool de le faire par la suite

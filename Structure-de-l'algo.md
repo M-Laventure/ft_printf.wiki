@@ -13,5 +13,10 @@ Une fois les caracteres stockes :
 * **Affichage et return**
 Une fois qu'on a fait tous ces traitements sur notre chaine de caractere, on affiche la chaine et on renvoie le nombre de caracteres.
 
-Questions & Remarques : 
+**Questions & Remarques : **
 - Pas besoin de traiter les autres conversions de reels differentes de "f"
+- On n'est pas forces de malloc, on peut faire tous les traitements et afficher directement 
+- le '*' wildcards est un bonus, ca peut etre cool de le faire par la suite
+- lancer le checker des que possible pour voir les cas particuliers de printf
+- checker ce que fait printf sur #0-0 
+- on n'est pas obliges de faire un tableau de pointeurs sur fonction. On peut aussi faire une structure qui contient toutes les fonctions, et ensuite imbriquer cette structure dans une autre structure qui est celle de printf

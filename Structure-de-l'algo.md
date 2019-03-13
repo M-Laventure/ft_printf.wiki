@@ -1,13 +1,14 @@
 # Update 13/03
 
-* **Parcourir la premiere chaine input** :
-Le % declenche les actions a effectuer. Tant qu'on ne le trouve pas, la fonction continue de parcourir la chaine et d'imprimer "betement" les caracteres. Des qu'elle en trouve un, elle doit scaner tous les elements de la chaine de caractere jusqu'a tomber sur un **type** OU sur un **caractere/chiffre qui n'est pas une option**.
+**Parcourir la premiere chaine d'input** :
+- Le % declenche les actions a effectuer. Tant qu'on ne le trouve pas, la fonction continue de parcourir la chaine et d'imprimer "betement" les caracteres. Des qu'elle en trouve un, elle doit scaner tous les elements de la chaine de caractere jusqu'a tomber sur un **type** OU sur un **caractere/chiffre qui n'est pas une option**.
+- On utilise stdarg pour passer d'un argument a l'autre a chaque fois qu'on passe par un %
 
-* **Remplir la structure ** : 
-1. On recupere toutes les options et on les mets dans la structure s_options via la fonction get_options
-3. On affiche au fur et a mesure les caracteres en s'assurant de respecter l'ordre de priorite de chaque option via la fonction print_format
+**Remplir la structure ** : 
+1. On recupere toutes les options et on les met dans la structure s_options via la fonction get_options
+2. On affiche au fur et a mesure les caracteres en s'assurant de respecter l'ordre de priorite de chaque option via la fonction print_format
 
-* **return**
+**return**
 On renvoie le nombre de caracteres.
 
 Elements pour optimiser la fonction

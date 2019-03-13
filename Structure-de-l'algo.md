@@ -18,8 +18,8 @@ Elements pour optimiser la fonction
 - le '*' wildcards est un bonus, ca peut etre cool de le faire par la suite
 - lancer le checker des que possible pour voir les cas particuliers de printf
 - checker ce que fait printf sur #0-0 
-
-# Premiere version
+_____________________________________________________________________________________________
+_**Premiere version**_
 _* **Parcourir la premiere chaine input** :_
 _Le % declenche les actions a effectuer. Tant qu'on ne le trouve pas, la fonction continue de parcourir la chaine et d'imprimer "betement" les caracteres. Des qu'elle en trouve un, elle doit stocker tous les elements de la chaine de caractere jusqu'a tomber sur un **type** OU sur un **caractere/chiffre qui n'est pas une option**._
 
